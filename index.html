@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Malê</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <div class="player-box">
+    <iframe
+      title="Player do Spotify — Finn Wolfhard"
+      src="https://open.spotify.com/embed/artist/2nmWcAqQtfgNp8Kpixa2CG?utm_source=generator&theme=0"
+      width="100%"
+      height="152"
+      frameborder="0"
+      allowfullscreen=""
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <header class="hero">
+    <div class="eyebrow">Um cantinho exclusivamente seu, Malê</div>
+    <h1>Quando sentir<br>necessário dar um <span>respiro</span></h1>
+    <p class="sub">Obs: Cada envelope tem um pedacinho de mim, óbvio que eu ia escrever tudo.</p>
+  </header>
+
+  <div class="grid" id="grid"></div>
+
+  <footer>
+    <div class="line"></div>
+    feito com muito carinho, meu amor. (E obrigado ao Claude também ele fez o layout)
+  </footer>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="letter" role="dialog" aria-modal="true" aria-labelledby="letter-title">
+    <button class="close-btn" id="closeBtn" aria-label="Fechar carta">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 1L15 15M15 1L1 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <div class="mini-seal"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.7-8-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.3-8 11-8 11z"/></svg></div>
+    <h2 id="letter-title"></h2>
+    <div id="letter-body"></div>
+    <div class="sign">Com muito amor, Vítor</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
